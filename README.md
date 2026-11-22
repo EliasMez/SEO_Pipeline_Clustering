@@ -1,18 +1,16 @@
 # Banking SEO Platform
 
 ## 📌 About
-Development of a unified SEO management platform at European level, as part of my apprenticeship within a banking group.
+End-to-end SEO data platform built for a European banking group to automate search performance tracking across multiple entities and markets.
 
-The application centralizes SEO data and provides entity-specific dashboards. It integrates semantic clustering of web pages, allowing users to filter KPIs by theme and compare performance against competitors across each thematic universe.
-
-A Machine Learning model was also developed to identify key Google ranking factors and guide SEO optimization strategies.
+The pipeline extracts data from external SEO APIs, runs ELT transformations and semantic page categorization, and feeds entity-specific dashboards in production to monitor visibility and benchmark competitors.
 
 ## 🛠️ Tech stack
-- Backend : Django, SQLite
-- Modelling : Python, Scikit-learn, Sentence-BERT
-- Visualization : Apache Superset
-- Automation : Python scripts
-- Data sources : Google Search Console API, DataForSEO API
+- **Backend:** Django, SQLite
+- **Data & ML:** Python, Scikit-learn, Sentence-BERT
+- **BI & Visualization:** Apache Superset
+- **Orchestration:** Automated Python scripts
+- **Data sources:** Google Search Console API, DataForSEO API
 
 ## 📄 Full report
-[📎 View the banking SEO report (PDF)](rapport_SEO_hidden.pdf)
+[📎 View the banking SEO report (PDF)](banking_seo_platform_report.pdf)
